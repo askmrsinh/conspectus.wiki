@@ -1,7 +1,7 @@
 # TO-DO
 
 ### SRS Document
-> ![due date](https://raw.githubusercontent.com/encharm/Font-Awesome-SVG-PNG/master/black/png/16/clock-o.png) _Feb 28, 2015 at 9:00 PM_
+> ![due date](https://raw.githubusercontent.com/encharm/Font-Awesome-SVG-PNG/master/black/png/16/clock-o.png) **_Feb 28, 2015 at 9:00 PM_**
 
 > > #### ![due date](https://raw.githubusercontent.com/encharm/Font-Awesome-SVG-PNG/master/black/png/16/list.png) Checklist
 > > - [X] add text
@@ -13,7 +13,7 @@
 
 
 ### Diagrams
-> ![due date](https://raw.githubusercontent.com/encharm/Font-Awesome-SVG-PNG/master/black/png/16/clock-o.png) _Feb 26, 2015 at 9:00 PM_
+> ![due date](https://raw.githubusercontent.com/encharm/Font-Awesome-SVG-PNG/master/black/png/16/clock-o.png) **_Feb 26, 2015 at 9:00 PM_**
 
 > ![due date](https://raw.githubusercontent.com/encharm/Font-Awesome-SVG-PNG/master/black/png/16/pencil.png) Use https://www.draw.io/ and Google Drive for drawing and saving all diagrams.
 > > #### ![due date](https://raw.githubusercontent.com/encharm/Font-Awesome-SVG-PNG/master/black/png/16/list.png) Checklist
