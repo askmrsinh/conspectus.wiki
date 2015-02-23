@@ -1,11 +1,25 @@
 # TO-DO
 
-> ### SRS Document
-> _Feb 28, 2015 at 9:00 PM_
+### SRS Document
+> ![due date](https://raw.githubusercontent.com/encharm/Font-Awesome-SVG-PNG/master/black/png/16/clock-o.png) _Feb 28, 2015 at 9:00 PM_
+
 > > #### Checklist
-> > - [ ] add text
+> > - [X] add text
 > > - [ ] add glossary
 > > - [ ] add Appendix
 > > - [ ] add diagrams
 > > - [ ] generate index
 > > - [ ] format document
+
+
+### Diagrams
+> ![due date](https://raw.githubusercontent.com/encharm/Font-Awesome-SVG-PNG/master/black/png/16/clock-o.png) _Feb 26, 2015 at 9:00 PM_
+
+> Use https://www.draw.io/ and Google Drive for drawing and saving all diagrams.
+> > #### Checklist
+> > - [ ] context
+> > - [X] use case
+> > - [ ] class
+> > - [ ] activity
+> > - [ ] data flow
+swim lane
