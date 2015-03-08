@@ -1,11 +1,11 @@
 # TO-DO
 
 ### SRS Document
-> ![due date](https://raw.githubusercontent.com/encharm/Font-Awesome-SVG-PNG/master/black/png/16/clock-o.png) **_Feb 28, 2015 at 9:00 PM_**
+> ![due date](https://raw.githubusercontent.com/encharm/Font-Awesome-SVG-PNG/master/black/png/16/clock-o.png) **_Mar 10, 2015 at 9:00 PM_**
 
 > > #### ![due date](https://raw.githubusercontent.com/encharm/Font-Awesome-SVG-PNG/master/black/png/16/list.png) Checklist
 > > - [X] add text
-> > - [ ] add glossary
+> > - [X] add glossary
 > > - [ ] add Appendix
 > > - [ ] add diagrams
 > > - [ ] generate index
@@ -27,4 +27,4 @@
 
 
 ### Submit SRS for approval
-> ![due date](https://raw.githubusercontent.com/encharm/Font-Awesome-SVG-PNG/master/black/png/16/clock-o.png) **_Mar 2, 2015_**
+> ![due date](https://raw.githubusercontent.com/encharm/Font-Awesome-SVG-PNG/master/black/png/16/clock-o.png) **_Mar 12, 2015_**
