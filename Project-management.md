@@ -4,8 +4,8 @@
 > ![due date](https://raw.githubusercontent.com/encharm/Font-Awesome-SVG-PNG/master/black/png/16/clock-o.png) **_Mar 10, 2015 at 9:00 PM_**
 
 > > #### ![due date](https://raw.githubusercontent.com/encharm/Font-Awesome-SVG-PNG/master/black/png/16/list.png) Checklist
-> > - [X] add text
-> > - [X] add glossary
+> > - [X] ~add text~
+> > - [X] ~add glossary~
 > > - [ ] add Appendix
 > > - [ ] add diagrams
 > > - [ ] generate index
@@ -19,7 +19,7 @@
 
 > > #### ![due date](https://raw.githubusercontent.com/encharm/Font-Awesome-SVG-PNG/master/black/png/16/list.png) Checklist
 > > - [ ] context
-> > - [X] use case
+> > - [X] ~use case~
 > > - [ ] class
 > > - [ ] activity
 > > - [ ] data flow
