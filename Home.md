@@ -6,10 +6,10 @@
 > > #### ![due date](https://raw.githubusercontent.com/encharm/Font-Awesome-SVG-PNG/master/black/png/16/list.png) Checklist
 > > - [X] ~~add text~~
 > > - [X] ~~add glossary~~
-> > - [ ] add Appendix
-> > - [ ] add diagrams
-> > - [ ] generate index
-> > - [ ] format document
+> > - [X] ~~add Appendix~~
+> > - [X] ~~add diagrams~~
+> > - [X] ~~generate index~~
+> > - [X] ~~format document~~
 
 
 ### Submit Diagrams
@@ -18,15 +18,15 @@
 > ![description](https://raw.githubusercontent.com/encharm/Font-Awesome-SVG-PNG/master/black/png/16/pencil.png) Use https://www.draw.io/ and Google Drive for drawing and saving all diagrams.
 
 > > #### ![due date](https://raw.githubusercontent.com/encharm/Font-Awesome-SVG-PNG/master/black/png/16/list.png) Checklist
-> > - [ ] context
+> > - [X] ~~context~~
 > > - [X] ~~use case~~
-> > - [ ] class
-> > - [ ] activity
-> > - [ ] data flow
-> > - [ ] swim lane
-> > - [ ] sequence
-> > - [ ] component
-> > - [ ] collabration
+> > - [X] ~~class~~
+> > - [X] ~~activity~~
+> > - [X] ~~data flow~~
+> > - [X] ~~swim lane~~
+> > - [X] ~~sequence~~
+> > - [X] ~~component~~
+> > - [X] ~~collabration~~
 
 
 ### Submit SRS
